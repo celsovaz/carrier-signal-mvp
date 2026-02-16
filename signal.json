@@ -1,0 +1,8 @@
+{
+  "order_id": "1",
+  "symbol": "EURUSD",
+  "type": "buy",
+  "lot": 0.10,
+  "sl": 1.0850,
+  "tp": 1.1000
+}
